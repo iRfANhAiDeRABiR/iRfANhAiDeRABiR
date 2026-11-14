@@ -142,7 +142,6 @@ flowchart LR
     <td>
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,ts,python,java,bash,html,css" /></a>
       <br/>
-      <sub>JavaScript (ES6+) • TypeScript • Python • Java • Bash • HTML5 • CSS3</sub>
     </td>
   </tr>
   <tr>
@@ -150,7 +149,6 @@ flowchart LR
     <td>
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" /></a>
       <br/>
-      <sub>React.js • Next.js (App Router) • Vite • Tailwind CSS • Responsive Design</sub>
     </td>
   </tr>
   <tr>
@@ -158,7 +156,6 @@ flowchart LR
     <td>
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express,mysql,firebase,mongodb" /></a>
       <br/>
-      <sub>Node.js • Express.js • MySQL • Firebase • MongoDB • REST APIs • JWT Auth</sub>
     </td>
   </tr>
   <tr>
@@ -166,7 +163,6 @@ flowchart LR
     <td>
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode" /></a>
       <br/>
-      <sub>Git • GitHub • Docker • Vercel • VS Code • Postman • Linux Environments</sub>
     </td>
   </tr>
 </table>
