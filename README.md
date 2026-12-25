@@ -76,7 +76,7 @@
 </a>
 &nbsp;&nbsp;
 <a href="./SECURITY.md">
-  <img src="https://img.shields.io/badge/Security-Policy%20Active-0F172A?style=for-the-badge&logo=shield&logoColor=22D3EE" alt="Security Policy Active" />
+  <img src="https://img.shields.io/badge/Security-Policy%20Active-0F172A?style=for-the-badge" alt="Security Policy Active" />
 </a>
 &nbsp;&nbsp;
 <img src="https://img.shields.io/badge/Status-Open%20to%20Building-22c55e?style=for-the-badge" alt="Open to Building" />
